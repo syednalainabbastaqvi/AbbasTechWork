@@ -73,7 +73,7 @@ export function HeroSection() {
               {!imgError ? (
                 <>
                   <img
-                    src="/assets/aistudio/WhatsApp_Image_2026-05-02_at_5.57.19_PM_d7a53b74.jpeg"
+                    src="./assets/aistudio/WhatsApp_Image_2026-05-02_at_5.57.19_PM_d7a53b74.jpeg"
                     alt="Portrait of Syed Nalain Abbas Taqvi, Computer Engineer, Web Developer, and PCB Designer"
                     referrerPolicy="no-referrer"
                     onError={() => setImgError(true)}

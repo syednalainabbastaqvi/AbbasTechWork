@@ -4,12 +4,17 @@ import type {
   ServiceItem,
   SkillGroup,
 } from '../types/portfolio';
+import heroPortraitImg from '../assets/images/abbas_hero_portrait_1797708037942.jpg';
+import pcbControllerImg from '../assets/images/project_pcb_controller_1797708038878.jpg';
+import avrEmbeddedImg from '../assets/images/project_avr_embedded_1797708039742.jpg';
+import webPlatformImg from '../assets/images/project_web_platform_1797708039722.jpg';
+import sensorGatewayImg from '../assets/images/project_sensor_gateway_1797708041401.jpg';
 
 export const BRAND = {
   name: 'AbbasTechWorks',
   owner: 'Abbas',
   title: 'Computer Engineer | Web Developer | PCB Designer',
-  heroImage: '/src/assets/images/abbas_hero_portrait_1797708037942.jpg',
+  heroImage: heroPortraitImg,
   heroImageAlt: 'Studio portrait of Abbas, Computer Engineer, Web Developer, and PCB Designer',
   tagline:
     'I engineer reliable systems from circuit board to browser — pairing modern web development with C++, Python, AVR Assembly, and custom PCB design.',
@@ -146,7 +151,7 @@ export const PROJECTS: ProjectItem[] = [
       'Full DRC check with fabrication-ready Gerber and BOM outputs',
     ],
     stack: ['PCB Design', 'Schematic Capture', '4-Layer Layout', 'USB-C'],
-    image: '/src/assets/images/project_pcb_controller_1797708038878.jpg',
+    image: pcbControllerImg,
     imageAlt: 'Macro photograph of a custom matte-black four-layer microcontroller PCB with gold pads and USB-C connector',
     featured: true,
     repoUrl: 'https://github.com/syednalainabbastaqvi',
@@ -168,7 +173,7 @@ export const PROJECTS: ProjectItem[] = [
       'Logic analyzer verification across timing edge cases',
     ],
     stack: ['AVR Assembly', 'C++', 'Hardware Timers', 'Logic Analysis'],
-    image: '/src/assets/images/project_avr_embedded_1797708039742.jpg',
+    image: avrEmbeddedImg,
     imageAlt: 'Embedded engineering bench with logic analyzer probes connected to a dark microcontroller board and oscilloscope waveforms',
     repoUrl: 'https://github.com/syednalainabbastaqvi',
   },
@@ -189,7 +194,7 @@ export const PROJECTS: ProjectItem[] = [
       'Editable Experience and Education records saved in browser storage',
     ],
     stack: ['HTML', 'CSS', 'JavaScript', 'Responsive UI'],
-    image: '/src/assets/images/project_web_platform_1797708039722.jpg',
+    image: webPlatformImg,
     imageAlt: 'Minimalist dark engineering studio monitor showing a structured web interface with subtle blue-purple ambient lighting',
     liveUrl: '#home',
     repoUrl: 'https://github.com/syednalainabbastaqvi',
@@ -211,7 +216,7 @@ export const PROJECTS: ProjectItem[] = [
       'Python automation scripts for CSV capture and quick plotting',
     ],
     stack: ['PCB Design', 'C++', 'Python', 'Serial Telemetry'],
-    image: '/src/assets/images/project_sensor_gateway_1797708041401.jpg',
+    image: sensorGatewayImg,
     imageAlt: 'Open matte-black CNC aluminum enclosure beside a compact sensor PCB and braided blue coaxial cable',
     repoUrl: 'https://github.com/syednalainabbastaqvi',
   },
