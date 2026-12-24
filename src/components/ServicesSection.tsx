@@ -24,7 +24,7 @@ export function ServicesSection({ onSelectService }: ServicesSectionProps) {
               Services
             </h2>
             <p className="mt-3 text-base leading-relaxed text-zinc-400">
-              Engineering support tailored for startups, independent makers, students, and small teams needing reliable web or hardware delivery.
+              Solutions tailored for businesses, startups, makers, and small teams needing reliable web development, AI automation, or hardware delivery.
             </p>
           </div>
 

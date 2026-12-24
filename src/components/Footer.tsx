@@ -32,7 +32,7 @@ export function Footer() {
               <BrandMark compact />
             </a>
             <p className="mt-3 text-sm text-zinc-400">
-              Computer Engineer &middot; Web Developer &middot; PCB Designer
+              Web Developer &middot; AI Automation &middot; PCB Designer
             </p>
           </div>
 

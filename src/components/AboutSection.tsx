@@ -8,11 +8,11 @@ const FOCUS_AREAS = [
   },
   {
     label: 'Engineering Focus',
-    value: 'Web Applications, Embedded Firmware & PCB Layout',
+    value: 'Web Development, AI Automation & Computer Engineering',
   },
   {
     label: 'Core Stack',
-    value: 'HTML, CSS, JavaScript, C++, Python, AVR Assembly',
+    value: 'HTML, CSS, JavaScript, n8n, AI APIs, C++, Python, AVR Assembly',
   },
   {
     label: 'Working Principles',
@@ -38,7 +38,7 @@ export function AboutSection() {
               About Me
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-zinc-400 max-w-xs">
-              Practical computer engineering combining software craft with hands-on electronics.
+              Modern web development, intelligent AI automation, and hands-on computer engineering.
             </p>
           </div>
 

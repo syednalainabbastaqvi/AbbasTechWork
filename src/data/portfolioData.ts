@@ -13,16 +13,16 @@ import sensorGatewayImg from '../assets/images/project_sensor_gateway_1797708041
 export const BRAND = {
   name: 'AbbasTechWorks',
   owner: 'Abbas',
-  title: 'Computer Engineer | Web Developer | PCB Designer',
+  title: 'Web Developer | AI Automation | PCB Designer',
   heroImage: heroPortraitImg,
-  heroImageAlt: 'Studio portrait of Abbas, Computer Engineer, Web Developer, and PCB Designer',
+  heroImageAlt: 'Studio portrait of Syed Nalain Abbas Taqvi, Web Developer, AI Automation, and PCB Designer',
   tagline:
-    'I engineer reliable systems from circuit board to browser — pairing modern web development with C++, Python, AVR Assembly, and custom PCB design.',
+    'I build modern web platforms, intelligent AI automation workflows, and reliable computer engineering systems — from n8n pipelines and chatbots to C++, Python, AVR Assembly, and PCB design.',
   aboutLead:
-    'AbbasTechWorks is the engineering studio and personal portfolio of Abbas, focused on bridging physical hardware and clean, responsive software.',
+    'AbbasTechWorks is the engineering studio and personal portfolio of Abbas, focused on modern web development, AI automation, and computer engineering.',
   aboutBody: [
-    'My work spans the full computing stack: designing multi-layer printed circuit boards and low-level AVR Assembly firmware on one end, and crafting fast, maintainable web applications with HTML, CSS, and JavaScript on the other.',
-    'Whether building a custom microcontroller carrier board, automating workflows in Python and C++, or launching a crisp portfolio website, I prioritize clarity, predictable performance, and clean documentation over unnecessary complexity.',
+    'My work brings together clean web interfaces built with HTML, CSS, and JavaScript, intelligent AI automation workflows powered by n8n and AI APIs, and low-level computer engineering spanning C++, Python, AVR Assembly, and custom PCB design.',
+    'Whether automating repetitive business processes, connecting AI tools with email and data pipelines, or engineering responsive websites and hardware systems, I focus on clarity, reliability, and measurable efficiency.',
   ],
 };
 
@@ -56,18 +56,18 @@ export const CONTACT_PROFILE: ContactProfile = {
 export const DISCIPLINE_PILLARS = [
   {
     index: '01',
-    label: 'Web Engineering',
+    label: 'Web Development',
     detail: 'Responsive interfaces with HTML, CSS, and JavaScript',
   },
   {
     index: '02',
-    label: 'Embedded & Systems',
-    detail: 'Deterministic C++, Python tooling, and AVR Assembly',
+    label: 'AI Automation',
+    detail: 'Intelligent workflows, chatbots, n8n, and AI API integrations',
   },
   {
     index: '03',
-    label: 'PCB Layout & Hardware',
-    detail: 'Schematic capture, routing, and fabrication-ready files',
+    label: 'PCB Designing',
+    detail: 'PCB layout design, schematic design, and custom circuit design',
   },
 ];
 
@@ -96,8 +96,31 @@ export const SKILL_GROUPS: SkillGroup[] = [
     ],
   },
   {
-    id: 'systems',
+    id: 'ai-automation',
     index: '02',
+    title: 'AI Automation',
+    summary: 'Intelligent workflows that save time, eliminate repetitive tasks, and connect business tools.',
+    skills: [
+      {
+        name: 'AI Workflow & n8n Automation',
+        scope: 'End-to-end n8n pipelines, webhooks, triggers, and automated business process flows.',
+        focus: 'Workflows',
+      },
+      {
+        name: 'Chatbot Development',
+        scope: 'AI-powered assistants built for websites, customer queries, and messaging channels.',
+        focus: 'Assistants',
+      },
+      {
+        name: 'AI API & Data Processing',
+        scope: 'AI API integration alongside automated email sorting, parsing, and data processing.',
+        focus: 'Integrations',
+      },
+    ],
+  },
+  {
+    id: 'systems',
+    index: '03',
     title: 'Software & Firmware',
     summary: 'Structured programming from high-level automation down to bare-metal registers.',
     skills: [
@@ -120,14 +143,24 @@ export const SKILL_GROUPS: SkillGroup[] = [
   },
   {
     id: 'hardware',
-    index: '03',
-    title: 'Hardware Engineering',
-    summary: 'Practical circuit boards designed with manufacturability and signal integrity in mind.',
+    index: '04',
+    title: 'PCB Designing',
+    summary: 'End-to-end electronics board design with clean routing and manufacturability in mind.',
     skills: [
       {
-        name: 'PCB Design',
-        scope: 'Schematic capture, component footprints, multi-layer routing, DRC, and Gerber exports.',
+        name: 'PCB Layout Design',
+        scope: 'Multi-layer routing, component placement, DRC verification, and Gerber exports.',
         focus: 'Board Layout',
+      },
+      {
+        name: 'Schematic Design',
+        scope: 'Clear schematic capture, pin assignments, decoupling networks, and BOM preparation.',
+        focus: 'Schematics',
+      },
+      {
+        name: 'Circuit Design',
+        scope: 'Analog and digital circuit design, power rails, protection, and microcontroller interfacing.',
+        focus: 'Electronics',
       },
     ],
   },
@@ -232,8 +265,23 @@ export const SERVICES: ServiceItem[] = [
     deliverables: ['Responsive UI', 'Clean Architecture', 'SEO Basics', 'Performance Tuning'],
   },
   {
-    id: 'portfolio-websites',
+    id: 'ai-automation',
     index: '02',
+    title: 'AI Automation',
+    description:
+      'I build intelligent automation workflows that help businesses save time, reduce repetitive tasks, and improve productivity using AI-powered tools.',
+    deliverables: [
+      'AI Workflow Automation',
+      'Chatbot Development',
+      'n8n Automation',
+      'Business Process Automation',
+      'AI API Integration',
+      'Automated Email and Data Processing',
+    ],
+  },
+  {
+    id: 'portfolio-websites',
+    index: '03',
     title: 'Portfolio Websites',
     description:
       'Tailored personal and studio portfolios for engineers, developers, and creators that showcase projects, skills, and services with clarity and authority.',
@@ -241,15 +289,21 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     id: 'pcb-design',
-    index: '03',
-    title: 'PCB Design',
+    index: '04',
+    title: 'PCB Designing',
     description:
-      'Schematic capture and printed circuit board layouts for microcontroller projects, prototypes, and custom electronics with clean routing and verified outputs.',
-    deliverables: ['Schematics', '2–4 Layer Routing', 'DRC Verification', 'Gerber & BOM'],
+      'Complete PCB layout design, schematic design, and circuit design for microcontroller projects, prototypes, and custom electronics with verified fabrication outputs.',
+    deliverables: [
+      'PCB Layout Design',
+      'Schematic Design',
+      'Circuit Design',
+      'DRC Verification',
+      'Gerber & BOM',
+    ],
   },
   {
     id: 'technical-solutions',
-    index: '04',
+    index: '05',
     title: 'Technical Solutions',
     description:
       'Focused engineering help across C++ programming, Python automation scripts, AVR Assembly debugging, and bridging hardware devices with web tools.',

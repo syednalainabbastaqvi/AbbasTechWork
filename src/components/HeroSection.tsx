@@ -34,11 +34,11 @@ export function HeroSection() {
             </h1>
 
             <p className="mt-3 text-lg sm:text-xl font-medium leading-snug text-zinc-200">
-              Computer Engineer{' '}
+              Web Developer{' '}
               <span className="mx-1.5 text-zinc-600" aria-hidden="true">
                 |
               </span>{' '}
-              <span className="brand-gradient-text">Web Developer</span>{' '}
+              <span className="brand-gradient-text">AI Automation</span>{' '}
               <span className="mx-1.5 text-zinc-600" aria-hidden="true">
                 |
               </span>{' '}
@@ -67,36 +67,47 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right column: Studio portrait */}
-          <div className="lg:col-span-5 flex items-center">
-            <div className="relative w-full overflow-hidden rounded-2xl border border-white/[0.12] bg-white aspect-square max-h-[520px]">
-              {!imgError ? (
-                <>
-                  <img
-                    src="./assets/aistudio/WhatsApp_Image_2026-05-02_at_5.57.19_PM_d7a53b74.jpeg"
-                    alt="Portrait of Syed Nalain Abbas Taqvi, Computer Engineer, Web Developer, and PCB Designer"
-                    referrerPolicy="no-referrer"
-                    onError={() => setImgError(true)}
-                    className="h-full w-full object-cover object-top"
-                  />
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#050507]/80 via-[#050507]/15 to-transparent"
-                  />
-                </>
-              ) : (
-                <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-blue-950/50 via-[#0a0a10] to-purple-950/50 p-8 text-center">
-                  <Cpu className="h-12 w-12 text-blue-400/80" aria-hidden="true" />
-                  <p className="mt-4 font-[var(--font-display)] text-lg font-semibold text-white">
-                    Syed Nalain Abbas Taqvi
-                  </p>
-                  <p className="mt-1 text-sm text-zinc-400">{BRAND.title}</p>
+          {/* Right column: Studio portrait with smooth float, glow, border & hover zoom */}
+          <div className="lg:col-span-5 flex items-center justify-center">
+            <div className="relative w-full max-w-[460px] lg:max-w-none animate-portrait-float">
+              {/* Soft animated ambient blue-purple glow behind picture */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-3 rounded-[26px] bg-gradient-to-br from-blue-500/35 via-indigo-500/25 to-purple-600/35 blur-2xl animate-portrait-glow"
+              />
+
+              {/* Subtle blue and purple glowing border */}
+              <div className="group relative rounded-2xl bg-gradient-to-br from-blue-500/75 via-indigo-400/50 to-purple-500/75 p-[1.5px] shadow-[0_0_28px_rgba(99,102,241,0.22)] transition-shadow duration-500 hover:shadow-[0_0_40px_rgba(139,92,246,0.34)]">
+                <div className="relative w-full overflow-hidden rounded-[14.5px] bg-white aspect-square max-h-[520px]">
+                  {!imgError ? (
+                    <>
+                      <img
+                        src="./assets/aistudio/WhatsApp_Image_2026-05-02_at_5.57.19_PM_d7a53b74.jpeg"
+                        alt="Portrait of Syed Nalain Abbas Taqvi, Web Developer, AI Automation, and PCB Designer"
+                        referrerPolicy="no-referrer"
+                        onError={() => setImgError(true)}
+                        className="h-full w-full object-cover object-top transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
+                      />
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#050507]/80 via-[#050507]/15 to-transparent"
+                      />
+                    </>
+                  ) : (
+                    <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-blue-950/50 via-[#0a0a10] to-purple-950/50 p-8 text-center">
+                      <Cpu className="h-12 w-12 text-blue-400/80" aria-hidden="true" />
+                      <p className="mt-4 font-[var(--font-display)] text-lg font-semibold text-white">
+                        Syed Nalain Abbas Taqvi
+                      </p>
+                      <p className="mt-1 text-sm text-zinc-400">{BRAND.title}</p>
+                    </div>
+                  )}
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 p-5 sm:p-6">
+                    <p className="text-xs font-medium tracking-wide text-zinc-300">
+                      Web &middot; AI Automation &middot; PCB Designing
+                    </p>
+                  </div>
                 </div>
-              )}
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 p-5 sm:p-6">
-                <p className="text-xs font-medium tracking-wide text-zinc-300">
-                  Hardware &middot; Firmware &middot; Web Software
-                </p>
               </div>
             </div>
           </div>

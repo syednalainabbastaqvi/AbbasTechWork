@@ -19,15 +19,15 @@ export function SkillsSection() {
               Technical Skills
             </h2>
             <p className="mt-3 max-w-xl text-base text-zinc-400">
-              Focused capabilities across web development, systems programming, bare-metal firmware, and circuit board layout.
+              Focused capabilities across web development, AI automation, systems programming, bare-metal firmware, and circuit board layout.
             </p>
           </div>
           <p className="text-xs text-zinc-500 whitespace-nowrap shrink-0 tabular-nums">
-            7 core disciplines
+            {SKILL_GROUPS.length} focus areas
           </p>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
           {SKILL_GROUPS.map((group) => (
             <div
               key={group.id}

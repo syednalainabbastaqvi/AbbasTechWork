@@ -111,6 +111,38 @@
   animation: marqueeScroll 34s linear infinite;
 }
 
+@keyframes portraitFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+.animate-portrait-float {
+  animation: portraitFloat 6s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes portraitGlow {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.985);
+  }
+  50% {
+    opacity: 0.78;
+    transform: scale(1.03);
+  }
+}
+
+.animate-portrait-glow {
+  animation: portraitGlow 5.5s ease-in-out infinite;
+  will-change: opacity, transform;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -124,7 +156,9 @@
   }
 
   .animate-marquee,
-  .animate-modal-enter {
+  .animate-modal-enter,
+  .animate-portrait-float,
+  .animate-portrait-glow {
     animation: none !important;
   }
 }
